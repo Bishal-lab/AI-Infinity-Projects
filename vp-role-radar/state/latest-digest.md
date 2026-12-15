@@ -1,17 +1,9 @@
-# VP Role Radar — Monday, 14 December 2026
+# VP Role Radar — Tuesday, 15 December 2026
 
-**New openings:** 1
+**New openings:** 0
 **Brief:** Vice President & equivalent key account management leadership in Life Insurance across India, the GCC and Asia
 
-## Stretch (1)
-
-### Director/Associate Director, Bancassurance Partnership Management (Product Marketing Focused) — Manulife
-
-- **Fit:** 52/100 (Stretch)
-- **Where:** Hong Kong
-- **Listed:** posted 11 Dec · Manulife / John Hancock
-- **Why it fits:** AVP & equivalent (associate director) · bancassurance · Asia — Hong Kong
-- **Apply:** https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_Jobs/job/Hong-Kong/Manager-Asst-Manager--Bancassurance-Partnership-Management_JR26101413-1
+No openings — but most sources could not be read this morning, so treat this as a broken run rather than a quiet market. See the footer, and run check-sources.
 
 ## Search these yourself
 
@@ -35,4 +27,4 @@
 
 ---
 
-33 postings read from 2/6 sources · 1 matched the profile · 1 new. Could not be read: AIA Group (HTTP 429), Prudential plc (HTTP 429), MetLife (HTTP 429), Zurich Insurance (HTTP 429). That is most of them — run check-sources.
+0 postings read from 0/6 sources · 0 matched the profile · 0 new. Could not be read: AIA Group (HTTP 429), Prudential plc (HTTP 429), Manulife / John Hancock (HTTP 429), Sun Life (HTTP 429), MetLife (HTTP 422), Zurich Insurance (HTTP 429). That is most of them — run check-sources.
